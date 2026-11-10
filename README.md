@@ -6,6 +6,7 @@
 
 Remove any Cyberpunk 2077 mod using its original .zip, .rar or .7z file. Every file is backed up before deletion, and you can restore, check, and track installed mods. Single .exe, 6 languages, dark/light HUD-style interface.
 
+
 > 💡 **Designed for Manual Installers:** This tool is made specifically for players who prefer to install their mods manually. If you manage your mods using automated tools like Vortex or Mod Organizer 2 (MO2), please use those managers to uninstall your files to keep their internal databases synchronized.
 
 ---
