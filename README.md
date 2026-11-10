@@ -57,7 +57,7 @@ The `.exe` is **not digitally signed** (code signing certificates cost money). W
 
 ## 🤝 Credits & Shout Outs
 
-- **Inspiration:** Inspired by the [Cyberpunk-Zip-Archive-Mod-Remover](https://github.com) repository by *Skiszczak*. This is a completely new, independent implementation written from scratch in C#.
+- **Inspiration:** Inspired by the <a href="https://github.com/Skiszczak/Cyberpunk-Zip-Archive-Mod-Remover" target="_blank">Cyberpunk-Zip-Archive-Mod-Remover</a> repository by *Skiszczak*. This is a completely new, independent implementation written from scratch in C#.
 - **Libraries:** Powered by **SharpCompress** (Adam Hathcock, MIT License) and Microsoft **.NET**.
 - Developed with the assistance of AI following guidelines by **BatMany**.
 - *Cyberpunk 2077 is a trademark of CD PROJEKT S.A. This is an unofficial, fan-made utility.*
