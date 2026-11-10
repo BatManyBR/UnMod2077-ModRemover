@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="UnMod 2077.png" alt="UnMod 2077 Banner" width="100%">
+  <img src="UnMod 2077 logo.png" alt="UnMod 2077 Banner" width="100%">
 </p>
 
 # UnMod 2077 - Mod Remover
