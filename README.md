@@ -9,9 +9,13 @@ Remove any Cyberpunk 2077 mod using its original .zip, .rar or .7z file. Every f
 &nbsp;
 
 > 💡 **Designed for Manual Installers:** This tool is made specifically for players who prefer to install their mods manually. If you manage your mods using automated tools like Vortex or Mod Organizer 2 (MO2), please use those managers to uninstall your files to keep their internal databases synchronized.
+
+&nbsp;
+
 ---
 
 ## ⚡ Main Features (Funcionalidades)
+
 
 ### Core
 - **Automatic Game Detection:** Finds Steam, GOG, and Epic Games installations automatically through Windows Registry and manifests.
