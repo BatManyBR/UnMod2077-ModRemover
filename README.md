@@ -2,7 +2,7 @@
   <img src="UnMod-new-banner.png" alt="UnMod 2077 Banner" width="100%">
 </p>
 <p align="center">
- <img src="https://img.shields.io/badge/Version-v1.0.0-00e5ff?style=for-the-badge"
+ <img src="https://img.shields.io/badge/Version-v3.0-00e5ff?style=for-the-badge"
 alt="Version" />
  <img src="https://img.shields.io/badge/License-MIT-fcee0a?style=for-the-badge"
 alt="License" />
@@ -24,7 +24,7 @@ Remove any Cyberpunk 2077 mod using its original `.zip`, `.rar` or `.7z` file. E
 ### Core
 * **Automatic Game Detection:** Finds Steam, GOG, and Epic Games installations automatically through Windows Registry and manifests.
 * **Read-Only Archive Analysis:** Reads `.zip`, `.rar`, and `.7z` formats without extracting them. It only scans the file list inside the archive.
-* **Preventive Backup with Size Check:** Copies files to a safe backup folder and verifies their integrity up to 3 times before deleting the original from the game directory.
+* **Preventive Backup with Size Check:** Copies files to a safe backup folder and verifies file size before deleting the original (up to 3 retry attempts).
 * **Simulation Mode:** Preview exactly what would be removed without touching a single file.
 * **History Tracking:** Remembers the mods you loaded or checked, allowing removal later even without the original archive.
 * **Visual Install Check:** Color-coded status in the terminal: 🟩 Green if fully installed, 🟪 Pink if files are missing.
