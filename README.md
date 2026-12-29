@@ -1,6 +1,14 @@
 <p align="center">
   <img src="UnMod-new-banner.png" alt="UnMod 2077 Banner" width="100%">
 </p>
+<p align="center">
+ <img src="https://img.shields.io/badge/Version-v1.0.0-00e5ff?style=for-the-badge"
+alt="Version" />
+ <img src="https://img.shields.io/badge/License-MIT-fcee0a?style=for-the-badge"
+alt="License" />
+ <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform" />
+ <img src="https://img.shields.io/badge/Game-Cyberpunk%202077-fcee0a?style=for-the-badge" alt="Game" />
+</p>
 
 # UnMod 2077 - Mod Remover
 
